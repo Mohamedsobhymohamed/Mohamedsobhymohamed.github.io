@@ -50,6 +50,7 @@
     '<button class="msc-launcher" type="button" aria-label="Ask about Mohamed" aria-expanded="false" aria-controls="msc-panel">',
     MARK,
     "</button>",
+    '<span class="msc-hint" aria-hidden="true">Hey, I\'m Mohamed\'s AI assistant</span>',
     '<div class="msc-panel" id="msc-panel" role="dialog" aria-modal="false" aria-label="Chat about Mohamed" hidden>',
     '<div class="msc-header">',
     '<div class="msc-id">',

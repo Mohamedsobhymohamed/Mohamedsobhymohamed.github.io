@@ -67,6 +67,41 @@
   display: block;
 }
 
+/* ---------- Launcher hint ----------
+   A bubble beside the button, shown on hover (and keyboard focus) only where
+   there is a real pointer. It never takes clicks and never moves the layout. */
+.msc-hint {
+  position: fixed;
+  right: 92px;
+  bottom: 36px;
+  z-index: 9998;
+  max-width: calc(100vw - 140px);
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--msc-elevated);
+  border: 1px solid var(--msc-rule-strong);
+  color: var(--msc-ink);
+  font-size: 12.5px;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transform: translateX(4px);
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 160ms var(--msc-ease), transform 160ms var(--msc-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .msc-launcher:hover + .msc-hint,
+  .msc-launcher:focus-visible + .msc-hint {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* ---------- Panel ---------- */
 .msc-panel {
   position: fixed;
