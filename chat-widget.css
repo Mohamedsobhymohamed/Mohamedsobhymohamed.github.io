@@ -62,8 +62,8 @@
 }
 
 .msc-launcher .msc-mark {
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   display: block;
 }
 
@@ -138,8 +138,8 @@
 }
 
 .msc-avatar .msc-mark {
-  width: 18px;
-  height: 18px;
+  width: 21px;
+  height: 21px;
   display: block;
   color: var(--msc-accent);
 }
