@@ -61,30 +61,10 @@
   transform: scale(0.98);
 }
 
-.msc-launcher img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 30%;
+.msc-launcher .msc-mark {
+  width: 26px;
+  height: 26px;
   display: block;
-}
-
-.msc-launcher .msc-mono {
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
-.msc-mono {
-  display: none;
-}
-
-.msc-noimg .msc-mono {
-  display: block;
-}
-
-.msc-noimg img {
-  display: none;
 }
 
 /* ---------- Panel ---------- */
@@ -157,18 +137,11 @@
   flex: 0 0 auto;
 }
 
-.msc-avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 50% 30%;
+.msc-avatar .msc-mark {
+  width: 18px;
+  height: 18px;
   display: block;
-}
-
-.msc-avatar .msc-mono {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--msc-secondary);
+  color: var(--msc-accent);
 }
 
 .msc-id-text {

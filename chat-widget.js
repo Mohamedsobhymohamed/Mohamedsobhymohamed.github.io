@@ -15,9 +15,10 @@
      --------------------------------------------------------------------- */
   var WORKER_URL = "https://portfolio-chat.mohamedsaker162002.workers.dev/chat";
 
-  /* Optional: your photo in the button and the header. Relative to the page.
-     Leave it alone if the two widget files sit next to index.html. */
-  var AVATAR_SRC = "assets/profile.jpg";
+  /* The avatar mark used in the button and the header: an inline shield, so
+     there is no image request and it stays crisp at both sizes. */
+  var MARK =
+    '<svg class="msc-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19 6v5.7c0 4-2.9 7.5-7 8.9-4.1-1.4-7-4.9-7-8.9V6l7-2.8z"/></svg>';
 
   /* --------------------------------------------------------------------- */
 
@@ -47,13 +48,12 @@
   root.className = "msc-root";
   root.innerHTML = [
     '<button class="msc-launcher" type="button" aria-label="Ask about Mohamed" aria-expanded="false" aria-controls="msc-panel">',
-    '<img data-avatar alt="" />',
-    '<span class="msc-mono" aria-hidden="true">MS</span>',
+    MARK,
     "</button>",
     '<div class="msc-panel" id="msc-panel" role="dialog" aria-modal="false" aria-label="Chat about Mohamed" hidden>',
     '<div class="msc-header">',
     '<div class="msc-id">',
-    '<span class="msc-avatar"><img data-avatar alt="" /><span class="msc-mono" aria-hidden="true">MS</span></span>',
+    '<span class="msc-avatar" aria-hidden="true">' + MARK + "</span>",
     '<span class="msc-id-text">',
     '<span class="msc-title">Ask about Mohamed</span>',
     '<span class="msc-sub">AI assistant</span>',
@@ -89,16 +89,6 @@
   var sendBtn = root.querySelector(".msc-send");
   var clearBtn = root.querySelector('[data-act="clear"]');
   var closeBtn = root.querySelector('[data-act="close"]');
-
-  // Avatars: attach the error handler before setting src so a missing photo
-  // falls back to the initials instead of showing a broken image.
-  Array.prototype.forEach.call(root.querySelectorAll("img[data-avatar]"), function (img) {
-    img.addEventListener("error", function () {
-      var holder = img.closest(".msc-launcher") || img.closest(".msc-avatar");
-      if (holder) holder.classList.add("msc-noimg");
-    });
-    img.src = AVATAR_SRC;
-  });
 
   /* ---------- Storage ---------- */
   function loadHistory() {
