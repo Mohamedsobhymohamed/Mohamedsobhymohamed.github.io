@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Saker — Penetration Tester</title>
+  <meta name="description" content="Mohamed Sobhy Mohamed Saker — Penetration Tester specializing in Web, Mobile & Network Security. Based in Cairo, Egypt." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111110'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='15' font-weight='800' fill='%23f2efe9'%3EM%3C/text%3E%3Ccircle cx='25' cy='21' r='2.5' fill='%23df5e4b'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" id="nav-brand">Mohamed Saker<span class="brand-dot">.</span></a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#toolchain" class="nav-link">Toolchain</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-contact-btn" id="nav-contact-btn">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link"><span class="mono-idx">02</span>About</a>
+        <a href="#projects" class="mobile-nav-link"><span class="mono-idx">03</span>Projects</a>
+        <a href="#experience" class="mobile-nav-link"><span class="mono-idx">04</span>Experience</a>
+        <a href="#skills" class="mobile-nav-link"><span class="mono-idx">05</span>Skills</a>
+        <a href="#toolchain" class="mobile-nav-link"><span class="mono-idx">06</span>Toolchain</a>
+        <a href="#certifications" class="mobile-nav-link"><span class="mono-idx">07</span>Certifications</a>
+        <a href="#education" class="mobile-nav-link"><span class="mono-idx">08</span>Education</a>
+        <a href="#contact" class="mobile-nav-link mobile-nav-contact"><span class="mono-idx">09</span>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 01 / HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">01 / PENETRATION TESTING</span>
+          <span class="section-aside">CAIRO, EGYPT</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title" id="hero-heading">
+              <span class="hero-title-line">Mohamed Sobhy</span>
+              <span class="hero-title-line hero-title-accent">Mohamed Saker</span>
+            </h1>
+
+            <p class="hero-role">Penetration Tester &middot; Web, Mobile &amp; Network Security</p>
+            <p class="hero-pitch">I find security problems in web and mobile applications, then write them up so a developer can fix them and a manager can decide.</p>
+
+            <div class="hero-links" aria-label="Contact links">
+              <a href="mailto:mohamedsaker162002@gmail.com" class="hero-link" id="hero-email-link">
+                <span>Email</span>
+                <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/mohamed-sobhi-saker/" class="hero-link" id="hero-linkedin-link" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span>
+                <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+              <a href="https://github.com/Mohamedsobhymohamed" class="hero-link" id="hero-github-link" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+              <a href="https://tryhackme.com/p/mohamedsaker" class="hero-link" id="hero-thm-link" target="_blank" rel="noopener noreferrer">
+                <span>TryHackMe</span>
+                <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-side">
+            <figure class="portrait-frame">
+              <div class="portrait-circle">
+                <img
+                  src="assets/profile.jpg"
+                  alt="Mohamed Sobhy Mohamed Saker"
+                  width="370"
+                  height="370"
+                  class="portrait-img"
+                  loading="eager"
+                />
+              </div>
+              <figcaption class="portrait-caption">
+                <span class="caption-label">LOCATION</span>
+                <span class="caption-value">Cairo, Egypt</span>
+              </figcaption>
+            </figure>
+
+            <a href="#projects" class="cta-pill" id="hero-cta-projects">
+              <span>Explore selected work</span>
+              <svg class="icon-down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5V12.5M8 12.5L4.5 9M8 12.5L11.5 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">02 / ABOUT</span>
+          <span class="section-aside">CAIRO, EGYPT</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="split-left">
+            <h2 class="section-title" id="about-heading">About</h2>
+            <p class="section-lead-meta">Penetration Tester &middot; Web, Mobile &amp; Network Security</p>
+          </div>
+
+          <div class="split-right prose">
+            <p>I'm a penetration tester based in Cairo, Egypt. I find security problems in web and mobile applications, then write them up so a developer can fix them and a manager can decide.</p>
+            <p>I ran web application assessments end to end: full-codebase static analysis, architecture review, and manual testing. Every finding is mapped to OWASP Top 10, CWE and CAPEC, with severity, root cause, an exploitation scenario, business impact, remediation and verification steps, then re-tested across audit rounds until it's closed.</p>
+            <p>Most recently at Cyberthos. Before that, the DEPI Vulnerability Analysis &amp; Penetration Testing track, NTI network security on the Huawei HCIA-Security curriculum, and Deloitte's NextStep Mentorship in cybersecurity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">03 / PROJECTS</span>
+          <span class="section-aside">01 &ndash; 03</span>
+        </div>
+
+        <div class="projects-header">
+          <h2 class="section-title" id="projects-heading">Projects</h2>
+          <p class="projects-count">THREE PROJECTS &nbsp;/&nbsp; 01&ndash;03</p>
+        </div>
+
+        <!-- Featured Project 01: Deutsch Elite -->
+        <article class="project-card project-card-featured" id="project-deutsch-elite">
+          <div class="project-preview project-preview-audit">
+            <div class="preview-index">01</div>
+            <div class="audit-board" aria-label="Deutsch Elite assessment summary">
+              <div class="audit-board-head">
+                <span class="audit-doc-title">DEUTSCH ELITE / SECURITY ASSESSMENT</span>
+                <span class="audit-doc-stack">REACT 19 &middot; TYPESCRIPT &middot; FIREBASE</span>
+              </div>
+              <div class="audit-metrics-grid">
+                <div class="audit-metric">
+                  <span class="audit-metric-num">3</span>
+                  <span class="audit-metric-label">Reports</span>
+                </div>
+                <div class="audit-metric">
+                  <span class="audit-metric-num">12</span>
+                  <span class="audit-metric-label">Tracked defects</span>
+                </div>
+                <div class="audit-metric">
+                  <span class="audit-metric-num audit-num-accent">8</span>
+                  <span class="audit-metric-label">Independent findings</span>
+                </div>
+                <div class="audit-metric">
+                  <span class="audit-metric-num">23</span>
+                  <span class="audit-metric-label">Previously reported revalidated</span>
+                </div>
+                <div class="audit-metric">
+                  <span class="audit-metric-num">10</span>
+                  <span class="audit-metric-label">Fixes confirmed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-body-main">
+              <p class="project-tags">REACT 19 &nbsp;/&nbsp; TYPESCRIPT &nbsp;/&nbsp; FIREBASE</p>
+              <h3 class="project-title">Deutsch Elite &mdash; Web application security assessment</h3>
+              <p class="project-desc">React 19, TypeScript, Firebase. Three reports, 12 tracked defects, 8 independent findings, 23 previously reported findings revalidated, 10 fixes confirmed.</p>
+              <a href="https://github.com/Mohamedsobhymohamed" class="project-repo-link" target="_blank" rel="noopener noreferrer">github.com/Mohamedsobhymohamed</a>
+            </div>
+            <a
+              href="https://github.com/Mohamedsobhymohamed"
+              class="circle-arrow-btn"
+              id="project-deutsch-elite-link"
+              aria-label="Open Mohamed Saker GitHub profile for Deutsch Elite"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Secondary Project Grid: 02 ShadowRecon & 03 DIVA -->
+        <div class="projects-grid-two">
+          <article class="project-card" id="project-shadowrecon">
+            <div class="project-preview project-preview-pipeline">
+              <div class="preview-index">02</div>
+              <div class="pipeline-mock" aria-label="ShadowRecon pipeline stages">
+                <div class="pipeline-head">
+                  <span>shadowrecon.py</span>
+                  <span>PYTHON</span>
+                </div>
+                <div class="pipeline-stages">
+                  <div class="pipeline-row">
+                    <span class="pipe-key">CHAIN</span>
+                    <span class="pipe-val">8+ tools chained</span>
+                  </div>
+                  <div class="pipeline-row">
+                    <span class="pipe-key">ROUTE</span>
+                    <span class="pipe-val">Tor / ProxyChains</span>
+                  </div>
+                  <div class="pipeline-row">
+                    <span class="pipe-key">WAF</span>
+                    <span class="pipe-val">19 bypass payload sets</span>
+                  </div>
+                  <div class="pipeline-row">
+                    <span class="pipe-key">RECON</span>
+                    <span class="pipe-val">Wayback discovery</span>
+                  </div>
+                  <div class="pipeline-row">
+                    <span class="pipe-key">SCAN</span>
+                    <span class="pipe-val pipe-accent">XSS / SQLi / LFI</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-body-main">
+                <p class="project-tags">PYTHON &nbsp;/&nbsp; RECON-TO-SCAN PIPELINE</p>
+                <h3 class="project-title">ShadowRecon &mdash; Recon-to-scan pipeline</h3>
+                <p class="project-desc">Python. 8+ tools chained, Tor/ProxyChains routing, WAF fingerprinting across 19 bypass payload sets, Wayback discovery, and XSS/SQLi/LFI stages. Built as the DEPI team capstone.</p>
+                <a href="https://github.com/Mohamedsobhymohamed/ShadowRecon" class="project-repo-link" target="_blank" rel="noopener noreferrer">github.com/Mohamedsobhymohamed/<wbr>ShadowRecon</a>
+              </div>
+              <a
+                href="https://github.com/Mohamedsobhymohamed/ShadowRecon"
+                class="circle-arrow-btn"
+                id="project-shadowrecon-link"
+                aria-label="Open ShadowRecon GitHub repository"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-diva">
+            <div class="project-preview project-preview-mobile">
+              <div class="preview-index">03</div>
+              <div class="taxonomy-mock" aria-label="DIVA Android static analysis mapping">
+                <div class="pipeline-head">
+                  <span>diva.apk</span>
+                  <span>MOBSF</span>
+                </div>
+                <div class="taxonomy-list">
+                  <div class="taxonomy-item">
+                    <span class="tax-num">01</span>
+                    <span class="tax-name">MobSF Static Assessment</span>
+                  </div>
+                  <div class="taxonomy-item">
+                    <span class="tax-num">02</span>
+                    <span class="tax-name">CWE Mapping</span>
+                  </div>
+                  <div class="taxonomy-item">
+                    <span class="tax-num">03</span>
+                    <span class="tax-name">OWASP Mobile Top 10</span>
+                  </div>
+                  <div class="taxonomy-item">
+                    <span class="tax-num">04</span>
+                    <span class="tax-name">MASVS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-body-main">
+                <p class="project-tags">ANDROID &nbsp;/&nbsp; MOBSF STATIC ANALYSIS</p>
+                <h3 class="project-title">DIVA &mdash; Android static analysis</h3>
+                <p class="project-desc">MobSF static assessment, findings mapped to CWE, OWASP Mobile Top 10 and MASVS.</p>
+                <a href="https://github.com/Mohamedsobhymohamed/diva-android-mobsf-static-analysis" class="project-repo-link" target="_blank" rel="noopener noreferrer">github.com/Mohamedsobhymohamed/<wbr>diva-android-mobsf-static-analysis</a>
+              </div>
+              <a
+                href="https://github.com/Mohamedsobhymohamed/diva-android-mobsf-static-analysis"
+                class="circle-arrow-btn"
+                id="project-diva-link"
+                aria-label="Open DIVA Android static analysis GitHub repository"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">04 / EXPERIENCE</span>
+          <span class="section-aside">ROLE HISTORY / 01&ndash;07</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="split-left">
+            <h2 class="section-title" id="experience-heading">Experience</h2>
+            <p class="section-lead-meta">Full-time, internships, mentorship, and technical training.</p>
+          </div>
+
+          <div class="split-right">
+            <ol class="index-list">
+              <li class="index-row">
+                <span class="row-num">01</span>
+                <div class="row-content">
+                  <h3 class="row-title">Penetration Tester &mdash; Cyberthos</h3>
+                  <p class="row-meta">Full-time &middot; Nov 2025 &ndash; Dec 2026 &middot; Cairo, Egypt &middot; Hybrid</p>
+                  <p class="row-desc">Ran web application security assessments end to end: full-codebase static analysis, architecture review, and Firebase security-rules review. Every finding mapped to OWASP Top 10, CWE and CAPEC, with severity, root cause, exploitation scenario, business impact, remediation and verification steps, then re-tested across audit rounds until closed. Engagements covered security, performance, accessibility, code quality and GDPR together.</p>
+                </div>
+              </li>
+
+              <li class="index-row">
+                <span class="row-num">02</span>
+                <div class="row-content">
+                  <h3 class="row-title">Deloitte NextStep Mentorship &mdash; Cybersecurity</h3>
+                  <p class="row-meta">Deloitte &middot; Oct 2026</p>
+                  <p class="row-desc">Selected for Deloitte's NextStep Mentorship Program in cybersecurity, Oct 2026 cohort.</p>
+                </div>
+              </li>
+
+              <li class="index-row">
+                <span class="row-num">03</span>
+                <div class="row-content">
+                  <h3 class="row-title">Penetration Tester &mdash; Digital Egypt Pioneers Initiative (DEPI)</h3>
+                  <p class="row-meta">Internship &middot; Jun 2025 &ndash; Dec 2025 &middot; Alexandria, Egypt &middot; Hybrid</p>
+                  <p class="row-desc">Ethical hacking, vulnerability scanning and pentesting with Burp Suite, Nmap, Metasploit, Wireshark, Hydra, Gobuster and John the Ripper. XSS, SQLi, CSRF and privilege escalation in labs. Built ShadowRecon as the team capstone. Practised on PortSwigger, TryHackMe, Hack The Box and picoCTF, and wrote full penetration test reports.</p>
+                </div>
+              </li>
+
+              <li class="index-row">
+                <span class="row-num">04</span>
+                <div class="row-content">
+                  <h3 class="row-title">Network Security &mdash; National Telecommunication Institute (NTI), Huawei HCIA-Security</h3>
+                  <p class="row-meta">Sep 2026</p>
+                  <p class="row-desc">HCIA-Security curriculum, ISO 27001 and Cybersecurity Classified Protection 2.0. Firewall login, security policy and NAT labs, hot standby, user management, IPSec and SSL VPN.</p>
+                </div>
+              </li>
+
+              <li class="index-row">
+                <span class="row-num">05</span>
+                <div class="row-content">
+                  <h3 class="row-title">Network Security &mdash; NTI</h3>
+                  <p class="row-meta">Internship &middot; Jul 2025 &ndash; Aug 2025 &middot; Remote</p>
+                  <p class="row-desc">120-hour network security and Security+ program plus 30 hours of soft skills.</p>
+                </div>
+              </li>
+
+              <li class="index-row">
+                <span class="row-num">06</span>
+                <div class="row-content">
+                  <h3 class="row-title">AWS Cloud and Security Engineering &mdash; Amazon Web Services</h3>
+                  <p class="row-meta">Internship &middot; May 2025 &middot; Remote</p>
+                  <p class="row-desc">EC2, S3, IAM, VPC, CloudTrail and Security Hub. Misconfiguration hunting and the shared responsibility model.</p>
+                </div>
+              </li>
+
+              <li class="index-row">
+                <span class="row-num">07</span>
+                <div class="row-content">
+                  <h3 class="row-title">Coding Tutor &mdash; iSchool</h3>
+                  <p class="row-meta">Part-time &middot; Jun 2026 &middot; Alexandria, Egypt &middot; On-site</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">05 / SKILLS</span>
+          <span class="section-aside">CAPABILITIES / 01&ndash;19</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="split-left">
+            <h2 class="section-title" id="skills-heading">Skills</h2>
+            <p class="section-lead-meta">Web app pentesting, mobile/Android testing, network security, and reporting.</p>
+          </div>
+
+          <div class="split-right">
+            <ul class="skills-grid" aria-label="Skills">
+              <li class="skill-item"><span class="skill-idx">01</span><span>Web app pentesting</span></li>
+              <li class="skill-item"><span class="skill-idx">02</span><span>Mobile/Android testing</span></li>
+              <li class="skill-item"><span class="skill-idx">03</span><span>Network security</span></li>
+              <li class="skill-item"><span class="skill-idx">04</span><span>Burp Suite</span></li>
+              <li class="skill-item"><span class="skill-idx">05</span><span>Nmap</span></li>
+              <li class="skill-item"><span class="skill-idx">06</span><span>Metasploit</span></li>
+              <li class="skill-item"><span class="skill-idx">07</span><span>Wireshark</span></li>
+              <li class="skill-item"><span class="skill-idx">08</span><span>Hydra</span></li>
+              <li class="skill-item"><span class="skill-idx">09</span><span>Gobuster</span></li>
+              <li class="skill-item"><span class="skill-idx">10</span><span>John the Ripper</span></li>
+              <li class="skill-item"><span class="skill-idx">11</span><span>Python</span></li>
+              <li class="skill-item"><span class="skill-idx">12</span><span>OWASP Top 10</span></li>
+              <li class="skill-item"><span class="skill-idx">13</span><span>CWE/CAPEC</span></li>
+              <li class="skill-item"><span class="skill-idx">14</span><span>MobSF</span></li>
+              <li class="skill-item"><span class="skill-idx">15</span><span>WAF bypass</span></li>
+              <li class="skill-item"><span class="skill-idx">16</span><span>Firebase security rules</span></li>
+              <li class="skill-item"><span class="skill-idx">17</span><span>Linux</span></li>
+              <li class="skill-item"><span class="skill-idx">18</span><span>Threat &amp; vulnerability management</span></li>
+              <li class="skill-item"><span class="skill-idx">19</span><span>Report writing</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / TOOLCHAIN -->
+    <section class="section" id="toolchain" aria-labelledby="toolchain-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">06 / TOOLCHAIN</span>
+          <span class="section-aside">FEATURED TOOLS / 01&ndash;18</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="split-left">
+            <h2 class="section-title" id="toolchain-heading">Toolchain</h2>
+            <p class="section-lead-meta">18 featured tools.</p>
+          </div>
+
+          <div class="split-right">
+            <ul class="tools-grid" aria-label="Featured toolchain">
+              <li class="tool-cell"><span class="tool-idx">01</span><span class="tool-name">Burp Suite Pro</span></li>
+              <li class="tool-cell"><span class="tool-idx">02</span><span class="tool-name">Nmap</span></li>
+              <li class="tool-cell"><span class="tool-idx">03</span><span class="tool-name">Nuclei</span></li>
+              <li class="tool-cell"><span class="tool-idx">04</span><span class="tool-name">ffuf</span></li>
+              <li class="tool-cell"><span class="tool-idx">05</span><span class="tool-name">sqlmap</span></li>
+              <li class="tool-cell"><span class="tool-idx">06</span><span class="tool-name">Metasploit</span></li>
+              <li class="tool-cell"><span class="tool-idx">07</span><span class="tool-name">subfinder</span></li>
+              <li class="tool-cell"><span class="tool-idx">08</span><span class="tool-name">httpx</span></li>
+              <li class="tool-cell"><span class="tool-idx">09</span><span class="tool-name">Amass</span></li>
+              <li class="tool-cell"><span class="tool-idx">10</span><span class="tool-name">Shodan</span></li>
+              <li class="tool-cell"><span class="tool-idx">11</span><span class="tool-name">testssl.sh</span></li>
+              <li class="tool-cell"><span class="tool-idx">12</span><span class="tool-name">Wappalyzer</span></li>
+              <li class="tool-cell"><span class="tool-idx">13</span><span class="tool-name">ZAP</span></li>
+              <li class="tool-cell"><span class="tool-idx">14</span><span class="tool-name">hashcat</span></li>
+              <li class="tool-cell"><span class="tool-idx">15</span><span class="tool-name">Prowler</span></li>
+              <li class="tool-cell"><span class="tool-idx">16</span><span class="tool-name">ScoutSuite</span></li>
+              <li class="tool-cell"><span class="tool-idx">17</span><span class="tool-name">Postman</span></li>
+              <li class="tool-cell"><span class="tool-idx">18</span><span class="tool-name">jq</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / CERTIFICATIONS -->
+    <section class="section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">07 / CERTIFICATIONS</span>
+          <span class="section-aside">CREDENTIALS / 01&ndash;10</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="split-left">
+            <h2 class="section-title" id="certifications-heading">Certifications</h2>
+            <p class="section-lead-meta">10 featured credentials.</p>
+          </div>
+
+          <div class="split-right">
+            <ol class="index-list">
+              <li class="index-row index-row-compact">
+                <span class="row-num">01</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">HCIA-Security</h3>
+                  <p class="row-meta">Huawei &middot; Sep 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">02</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Offensive Security Operations</h3>
+                  <p class="row-meta">Cybrary &middot; Nov 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">03</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Cyber Job Simulation</h3>
+                  <p class="row-meta">Deloitte &middot; Oct 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">04</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Cyber Security Consulting</h3>
+                  <p class="row-meta">PwC &middot; Nov 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">05</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Cybersecurity Architecture</h3>
+                  <p class="row-meta">IBM &middot; Oct 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">06</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">NSE 2 Certified Cybersecurity</h3>
+                  <p class="row-meta">Fortinet &middot; Sep 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">07</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Junior Cybersecurity Analyst Career Path</h3>
+                  <p class="row-meta">Cisco &middot; Sep 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">08</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Linux Privilege Escalation</h3>
+                  <p class="row-meta">BugzZone &middot; Dec 2026</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">09</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Vulnerability Analysis and Penetration Testing</h3>
+                  <p class="row-meta">DEPI &middot; Dec 2025</p>
+                </div>
+              </li>
+              <li class="index-row index-row-compact">
+                <span class="row-num">10</span>
+                <div class="row-content row-content-cert">
+                  <h3 class="row-title">Ethical Hacking</h3>
+                  <p class="row-meta">MaharaTech &middot; Jul 2026 &middot; Credential ID mFjzj3yXO5</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / EDUCATION -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-meta-bar">
+          <span class="section-eyebrow">08 / EDUCATION</span>
+          <span class="section-aside">ACADEMIC / 2026</span>
+        </div>
+
+        <div class="split-layout">
+          <div class="split-left">
+            <h2 class="section-title" id="education-heading">Education</h2>
+          </div>
+
+          <div class="split-right">
+            <ol class="index-list">
+              <li class="index-row index-row-compact">
+                <span class="row-num">01</span>
+                <div class="row-content">
+                  <h3 class="row-title">BEng, Computer and Communication Engineering</h3>
+                  <p class="row-meta">Alexandria University, 2026</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 09 / CONTACT -->
+  <footer class="contact-footer" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-meta-bar section-meta-bar-footer">
+        <span class="section-eyebrow">09 / CONTACT</span>
+        <span class="section-aside">CAIRO, EGYPT</span>
+      </div>
+
+      <div class="contact-inner">
+        <div class="contact-copy">
+          <h2 class="contact-title" id="contact-heading">Let&rsquo;s work together.</h2>
+          <p class="contact-subtitle">Penetration Tester &middot; Web, Mobile &amp; Network Security &middot; Cairo, Egypt</p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:mohamedsaker162002@gmail.com" class="email-pill" id="contact-email-btn">
+            <span>mohamedsaker162002@gmail.com</span>
+            <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+          </a>
+          <button type="button" class="copy-email-btn" id="copy-email-btn" aria-live="polite">Copy email</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/mohamed-sobhi-saker/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/Mohamedsobhymohamed" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://tryhackme.com/p/mohamedsaker" target="_blank" rel="noopener noreferrer">TryHackMe</a>
+        </div>
+        <p class="footer-name">Mohamed Sobhy Mohamed Saker</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
